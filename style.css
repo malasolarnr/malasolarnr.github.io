@@ -78,7 +78,8 @@ body{background:var(--bg);color:var(--text);font-family:'EB Garamond',Georgia,se
 .decade-divider::after{content:'';flex:1;height:1px;background:var(--rule)}
 
 /* BANDS */
-.band{margin-bottom:3rem;scroll-margin-top:72px}
+.band{display:grid;grid-template-columns:3fr 1fr;column-gap:2rem;margin-bottom:3rem;scroll-margin-top:72px}
+.band>*:not(.band-members){grid-column:1}
 .band-header{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem .8rem;margin-bottom:.7rem}
 .band-name{font-family:'Bebas Neue',Impact,sans-serif;font-size:1.9rem;letter-spacing:.04em;color:var(--text);text-decoration:none;transition:color .15s;line-height:1}
 .band-name:hover{color:var(--red)}
@@ -86,14 +87,16 @@ body{background:var(--bg);color:var(--text);font-family:'EB Garamond',Georgia,se
 .band-meta .city{color:var(--red);font-weight:600}
 [data-theme="dark"] .band-meta .city{color:var(--red-light)}
 .band p{font-size:1.05rem;line-height:1.75;color:var(--text);opacity:.88;margin-bottom:.55rem}
-.band-members{display:flex;flex-wrap:wrap;gap:.35rem .5rem;margin:.8rem 0}
-.member{font-family:'Barlow Condensed',sans-serif;font-size:.88rem;font-weight:400;letter-spacing:.04em;color:var(--chip-text);background:var(--chip-bg);border:1px solid var(--chip-border);padding:.28em .75em;line-height:1.4;transition:background .15s,border-color .15s,color .15s}
-.member:hover{background:var(--surface2);border-color:var(--text-dim);color:var(--text)}
-.member strong{color:var(--text);font-weight:600;font-size:.92rem}
-.nota{display:block;background:var(--nota-bg);border-left:3px solid var(--nota-border);padding:.5rem .9rem;font-size:1rem;font-style:italic;color:var(--nota-text);margin:.5rem 0 .8rem;line-height:1.6}
+.band-members{grid-column:2;grid-row:1 / span 10;align-self:start;display:flex;flex-direction:column;gap:0;margin:0;padding-top:.3rem;border-left:1px solid var(--rule);padding-left:1.1rem;text-align:right}
+.member{font-family:'Barlow Condensed',sans-serif;font-size:.8rem;font-weight:400;letter-spacing:.03em;color:var(--text-muted);background:none;border:none;border-bottom:1px solid var(--rule2);padding:.38em 0;line-height:1.5;transition:color .12s;text-align:right}
+.member:last-child{border-bottom:none}
+.member:hover{color:var(--text)}
+.member strong{color:var(--text);font-weight:600;font-size:.88rem;display:block;text-align:right;letter-spacing:.01em}
+.nota{display:block;background:var(--surface2);border-left:3px solid var(--nota-border);padding:.5rem .9rem;font-size:1rem;font-style:italic;color:var(--text);margin:.5rem 0 .8rem;line-height:1.6}
 .band-disc{margin-top:.7rem;font-family:'Barlow Condensed',sans-serif;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--text-dim)}
 .band-disc span{color:var(--text-muted);font-style:italic;font-family:'EB Garamond',serif;text-transform:none;letter-spacing:0;font-size:.96rem}
 .band-rule{border:none;border-top:1px solid var(--rule2);margin:3rem 0 0}
+@media(max-width:900px){.band{grid-template-columns:1fr}.band-members{grid-column:1;grid-row:auto;border-left:none;padding-left:0;border-top:1px solid var(--rule2);padding-top:.5rem;flex-direction:row;flex-wrap:wrap;gap:.3rem .45rem}.member{border-bottom:none;background:var(--chip-bg);border:1px solid var(--chip-border);padding:.25em .65em}.member strong{display:inline}}
 .baza-note{margin-top:4.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-family:'Barlow Condensed',sans-serif;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-dim);line-height:1.6}
 
 /* RIGHT SIDEBAR */
