@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Podcast — Mala šola rokenrola</title>
+<meta name="description" content="Video podcast o slovenskem rokenrolu. Pogovori z glasbeniki.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Barlow+Condensed:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../landing.css">
+<style>
+.podcast-body{max-width:720px;margin:0 auto}
+.podcast-body h1{font-family:'Bebas Neue',Impact,sans-serif;font-size:clamp(3rem,10vw,7rem);line-height:.92;margin-bottom:.4em}
+.podcast-body h1 em{color:var(--red);font-style:normal}
+.podcast-body .lead{font-size:clamp(1rem,1.8vw,1.25rem);line-height:1.75;color:var(--cream);opacity:.75;margin-bottom:3rem;font-style:italic}
+.ep-list{list-style:none;padding:0;margin:0}
+.ep-item{border-top:1px solid var(--rule);padding:1.5rem 0;display:grid;grid-template-columns:auto 1fr;gap:.8rem 1.5rem;align-items:baseline}
+.ep-num{font-family:'Bebas Neue',Impact,sans-serif;font-size:1.4rem;color:var(--red);letter-spacing:.04em;white-space:nowrap}
+.ep-info{}
+.ep-title{font-family:'Bebas Neue',Impact,sans-serif;font-size:1.6rem;letter-spacing:.04em;color:var(--cream);text-decoration:none;display:block;transition:color .15s;line-height:1.1;margin-bottom:.3em}
+.ep-title:hover{color:var(--red)}
+.ep-guest{font-family:'Barlow Condensed',sans-serif;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem}
+.ep-desc{font-size:.97rem;line-height:1.65;opacity:.75;margin-bottom:.7rem}
+.ep-links{display:flex;gap:1rem;flex-wrap:wrap}
+.ep-links a{font-family:'Barlow Condensed',sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-decoration:none;border:1px solid rgba(240,233,214,.15);padding:.25em .8em;transition:border-color .15s,color .15s}
+.ep-links a:hover{border-color:var(--cream);color:var(--cream)}
+.ep-prihaja{font-family:'Barlow Condensed',sans-serif;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);opacity:.5;margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
+.back-nav{font-family:'Barlow Condensed',sans-serif;font-size:.75rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--red);text-decoration:none;display:inline-flex;align-items:center;gap:.4rem;margin-bottom:3rem;transition:opacity .15s}
+.back-nav:hover{opacity:.7}
+</style>
+</head>
+<body>
+<main>
+  <div class="top-bar"><span class="label">malasola.si</span></div>
+  <div class="podcast-body">
+    <a href="../index.html" class="back-nav">← Nazaj</a>
+    <h1>Mala šola<br><em>rokenrola</em></h1>
+    <p class="lead">Pogovori s slovenskimi glasbeniki — o rokodelstvu, pisanju, poslu in življenju za ali pred inštrumentom.</p>
+
+    <ul class="ep-list">
+      <!-- Epizode se dodajajo sem. Primer:
+      <li class="ep-item">
+        <span class="ep-num">001</span>
+        <div class="ep-info">
+          <a href="../001/index.html" class="ep-title">Naslov epizode</a>
+          <div class="ep-guest">Ime Priimek</div>
+          <p class="ep-desc">Kratek opis epizode.</p>
+          <div class="ep-links">
+            <a href="#">Spotify</a>
+            <a href="#">YouTube</a>
+            <a href="#">Apple Podcasts</a>
+          </div>
+        </div>
+      </li>
+      -->
+    </ul>
+
+    <p class="ep-prihaja">Prve epizode prihajajo kmalu.</p>
+  </div>
+</main>
+<footer>
+  <span>© Mala šola rokenrola</span>
+  <span><a href="../casovnica/index.html" style="color:inherit;text-decoration:none">Časovnica</a></span>
+</footer>
+</body>
+</html>
